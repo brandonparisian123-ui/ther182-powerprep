@@ -25,4 +25,4 @@ This is an independent study aid, not an official Saskatchewan Polytechnic exam 
 
 ## Published site
 
-The site is configured for GitHub Pages using the Actions workflow in `.github/workflows/deploy-pages.yml`.
+GitHub Pages is configured to publish the site with GitHub Actions whenever the main branch is updated.
