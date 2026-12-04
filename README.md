@@ -22,3 +22,7 @@ Practice scores and missed-question history are saved in the browser's local sto
 ## Study note
 
 This is an independent study aid, not an official Saskatchewan Polytechnic exam or course resource. The 100 questions are a starter bank, not a complete assessment of every course concept.
+
+## Published site
+
+The site is configured for GitHub Pages using the Actions workflow in `.github/workflows/deploy-pages.yml`.
